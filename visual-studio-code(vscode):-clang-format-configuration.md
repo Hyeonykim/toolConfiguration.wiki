@@ -1,10 +1,16 @@
-# 1. Install clang-format plugin from visual studio code
+# 1. Install clang-format
+
+* [Manual to install clang-format](https://github.com/Hyeonykim/toolConfiguration/wiki/Install-clang-format)
+
+
+
+# 2. Install clang-format plugin from visual studio code
 
 - Install clang-format plugin from visual studio code
 
     ![image](https://user-images.githubusercontent.com/11805096/174433114-b19ac478-c684-4fb8-8ec8-dffe4611135b.png)
 
-# 2. Config vscode formatter and clang-format
+# 3. Config vscode formatter and clang-format
 
 - Open Setting Json
 
@@ -29,7 +35,7 @@
     }
     ```
 
-# 3. Save one of the following style to your project directory as ".clang-format"
+# 4. Save one of the following style to your project directory as ".clang-format"
 
 * [chromium](https://github.com/Hyeonykim/toolConfiguration/blob/main/clang-format/chromium/.clang-format)
 * [google](https://github.com/Hyeonykim/toolConfiguration/blob/main/clang-format/google/.clang-format)
@@ -37,7 +43,7 @@
 * [mozilla](https://github.com/Hyeonykim/toolConfiguration/blob/main/clang-format/mozilla/.clang-format)
 * [webkit](https://github.com/Hyeonykim/toolConfiguration/blob/main/clang-format/webkit/.clang-format)
 
-# 4. For Your Information
+# 5. For Your Information
 * Visual Studio Code Version
 
   ![image](https://user-images.githubusercontent.com/11805096/174420553-104693db-4849-4681-8bef-16c689032df3.png)
