@@ -60,3 +60,7 @@
     clang-format version 10.0.0-4ubuntu1
     ```
     * Remember clang-format executable location, the path will use for "clang-format.executable" configuration
+
+# 2. For Your Information
+
+* Recomend to use npm to install clang-format because the npm install newer version than apt
